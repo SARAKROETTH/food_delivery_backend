@@ -2,7 +2,6 @@ from fastapi import FastAPI
 
 from Database import Base, engine
 
-
 app = FastAPI()
 
 # For create all Table That was import above
